@@ -1,0 +1,11 @@
+<div class="grid">
+
+    @for (person of people(); track person.id) {
+
+    <app-people-card
+        [person]="person">
+    </app-people-card>
+
+}
+
+</div>

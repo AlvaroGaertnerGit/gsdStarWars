@@ -1,0 +1,27 @@
+<div class="card">
+
+    <img
+        [src]="person().image"
+        [alt]="person().name">
+
+    <h2>{{ person().name }}</h2>
+
+    <p>
+        <strong>Species:</strong>
+        {{ person().species }}
+    </p>
+
+    <p>
+        <strong>Height:</strong>
+        {{ person().height }} m
+    </p>
+
+    <a
+        [routerLink]="['/people', person().id]"
+        class="button">
+
+        View profile
+
+    </a>
+
+</div>

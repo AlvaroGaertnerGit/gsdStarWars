@@ -1,0 +1,128 @@
+.cursor{
+
+    position:fixed;
+
+    width:16px;
+
+    height:16px;
+
+    border-radius:50%;
+
+    pointer-events:none;
+
+    z-index:999999;
+
+    transform:translate(-50%,-50%);
+
+    background:var(--cursor-color);
+
+    transition:
+        width .15s,
+        height .15s,
+        background .3s;
+
+    box-shadow:
+
+        0 0 8px var(--cursor-color),
+
+        0 0 18px var(--cursor-color),
+
+        0 0 35px var(--cursor-color),
+
+        0 0 70px var(--cursor-color);
+
+}
+
+.cursor::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-12px;
+
+    border-radius:50%;
+
+    border:2px solid var(--cursor-color);
+
+    opacity:.45;
+
+    animation:pulse 1.6s infinite;
+
+}
+
+.cursor::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-26px;
+
+    border-radius:50%;
+
+    border:1px solid var(--cursor-color);
+
+    opacity:.2;
+
+    animation:pulse2 2.4s infinite;
+
+}
+
+.clicked{
+
+    width:28px;
+
+    height:28px;
+
+    box-shadow:
+
+        0 0 20px var(--cursor-color),
+
+        0 0 45px var(--cursor-color),
+
+        0 0 90px var(--cursor-color),
+
+        0 0 150px var(--cursor-color);
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(.8);
+
+        opacity:.6;
+
+    }
+
+    100%{
+
+        transform:scale(1.5);
+
+        opacity:0;
+
+    }
+
+}
+
+@keyframes pulse2{
+
+    0%{
+
+        transform:scale(.6);
+
+        opacity:.3;
+
+    }
+
+    100%{
+
+        transform:scale(2);
+
+        opacity:0;
+
+    }
+
+}

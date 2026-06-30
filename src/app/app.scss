@@ -1,0 +1,81 @@
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+    background:#05070D;
+
+}
+
+.stars{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+        radial-gradient(circle,#fff 1px,transparent 1px);
+
+    background-size:70px 70px;
+
+    opacity:.25;
+
+    animation:stars 80s linear infinite;
+
+}
+
+.nebula{
+
+    position:absolute;
+
+    width:600px;
+
+    height:600px;
+
+    border-radius:50%;
+
+    filter:blur(140px);
+
+}
+
+.nebula-1{
+
+    background:#1746A2;
+
+    top:-200px;
+
+    left:-200px;
+
+}
+
+.nebula-2{
+
+    background:#4B0082;
+
+    bottom:-200px;
+
+    right:-200px;
+
+}
+
+@keyframes stars{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-800px);
+
+}
+
+}

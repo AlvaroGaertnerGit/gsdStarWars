@@ -1,0 +1,105 @@
+.intro {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: black;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    z-index: 99999;
+
+}
+
+.long-time {
+
+    position: absolute;
+
+    text-align: center;
+
+    color: #4BD5EE;
+
+    font-size: 2rem;
+
+    line-height: 1.6;
+
+    animation: introText 4s forwards;
+
+}
+
+.logo {
+
+    position: absolute;
+
+    font-size: 6rem;
+
+    font-family: Orbitron, sans-serif;
+
+    color: #FFE81F;
+
+    font-weight: 900;
+
+    letter-spacing: 8px;
+
+    opacity: 0;
+
+    animation: logoAppear 2s forwards;
+
+    animation-delay: 2.8s;
+
+}
+
+@keyframes introText {
+
+    0% {
+
+        opacity: 0;
+
+    }
+
+    10% {
+
+        opacity: 1;
+
+    }
+
+    70% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        opacity: 0;
+
+    }
+
+}
+
+@keyframes logoAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(4);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}

@@ -1,0 +1,165 @@
+@use '../../../styles/abstracts/variables' as *;
+@use '../../../styles/abstracts/mixins' as *;
+
+.detail-page{
+
+    padding:3rem 0;
+
+}
+
+.back {
+
+  display: inline-flex;
+  align-items: center;
+  gap: .75rem;
+
+  padding: .85rem 1.5rem;
+
+  color: $sw-yellow;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  border: 1px solid rgba($sw-yellow, .4);
+  border-radius: 999px;
+
+  background: rgba($sw-yellow, .06);
+  backdrop-filter: blur(8px);
+
+  transition: all .3s ease;
+
+  box-shadow:
+    inset 0 0 10px rgba($sw-yellow, .08),
+    0 0 15px rgba($sw-yellow, .12);
+
+  &::before {
+    content: "◀";
+    font-size: .8rem;
+    transition: transform .3s ease;
+  }
+
+  &:hover {
+
+    background: rgba($sw-yellow, .15);
+
+    border-color: $sw-yellow;
+
+    box-shadow:
+      0 0 25px rgba($sw-yellow, .45),
+      inset 0 0 20px rgba($sw-yellow, .15);
+
+    transform: translateX(-4px);
+
+    &::before {
+      transform: translateX(-4px);
+    }
+  }
+
+  &:active {
+    transform: scale(.97);
+  }
+
+}
+
+.detail-card{
+
+    @include glass;
+
+    display:grid;
+
+    grid-template-columns:350px 1fr;
+
+    gap:3rem;
+
+    padding:2rem;
+
+    border-radius:$radius;
+
+    animation:fadeUp .5s;
+
+    @media(max-width:$tablet){
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+.image{
+
+    img{
+
+        width:100%;
+
+        border-radius:$radius;
+
+        box-shadow:$shadow-glow;
+
+    }
+
+}
+
+.content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    h1{
+
+        font-size:3rem;
+
+        margin-bottom:.5rem;
+
+    }
+
+}
+
+.species{
+
+    color:$sw-yellow;
+
+    margin-bottom:2rem;
+
+    opacity:.8;
+
+}
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:1rem;
+
+    margin-bottom:2rem;
+
+}
+
+.stat{
+
+    @include glass;
+
+    padding:1rem;
+
+    border-radius:12px;
+
+    span{
+
+        display:block;
+
+        color:$text-secondary;
+
+        margin-bottom:.4rem;
+
+    }
+
+    strong{
+
+        font-size:1.2rem;
+
+    }
+
+}

@@ -1,0 +1,23 @@
+header{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:100;
+
+    background:rgba(0,0,0,.75);
+
+    backdrop-filter:blur(12px);
+
+    padding:1.2rem 2rem;
+
+    border-bottom:1px solid #ffe81f;
+
+}
+
+.logo{
+
+    max-width: 10%
+
+}

@@ -1,0 +1,54 @@
+@if (loading()) {
+
+    <h2 class="loading">
+        🚀 Loading galaxy...
+    </h2>
+
+} @else {
+
+<div class="hero">
+
+    <h1>STAR WARS EXPLORER</h1>
+
+    <p>
+        Discover your favourite Star Wars characters
+    </p>
+
+    <input
+        type="text"
+        placeholder="🔍 Search character..."
+        [ngModel]="search()"
+        (ngModelChange)="onSearch($event)">
+
+</div>
+
+<app-people-list
+    [people]="pagedPeople()">
+</app-people-list>
+<div class="pagination">
+
+    <button
+        (click)="page.set(page() - 1)"
+        [disabled]="page() === 1">
+
+        ← Previous
+
+    </button>
+
+    <span>
+
+        Page {{ page() }} of {{ totalPages() }}
+
+    </span>
+
+    <button
+        (click)="page.set(page() + 1)"
+        [disabled]="page() === totalPages()">
+
+        Next →
+
+    </button>
+
+</div>
+
+}
